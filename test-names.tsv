@@ -1,5 +1,5 @@
 nconst	primaryName	birthYear	deathYear	primaryProfession	knownForTitles
-ta001 michael jackson	1991	2044	actress	tf003,tf029,tf052,tf036
+ta001 michael jackson	1991	2044	actress  tf003,tf029,tf052,tf036
 ta002 william garcia	1984	2028	actor	tf003,tf040
 ta003 thomas fletcher	1991	\N	actress	tf020,tf051,tf048,tf064,tf067
 ta004 lisa johnson	1988	2036	actress	tf048,tf048,tf012,tf061
