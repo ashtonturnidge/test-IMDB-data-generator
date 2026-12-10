@@ -90,7 +90,7 @@ int main(int argc, char* argv[])
                 snprintf(nconst, length, "ta0%d", (i+1));
             } else snprintf(nconst, length, "ta00%d", (i+1));
             fprintf(fnameptr, nconst);
-            fprintf(fnameptr, " ");
+            fprintf(fnameptr, "\t");
             fprintf(fnameptr, primaryName[i]);
             
             fprintf(fnameptr, "\t");
